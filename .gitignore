@@ -1,0 +1,79 @@
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example        # keep the example template committed
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual environments (common folder names at project root level)
+venv/
+.venv/
+env/
+ENV/
+# Venv subdirs — scoped to typical venv locations, not generic project folders
+venv/Lib/
+venv/Scripts/
+venv/Include/
+.venv/Lib/
+.venv/Scripts/
+.venv/Include/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.cache/
+*.local
+
+# ── Upload artifacts (user-submitted files) ───────────────────────────────────
+backend/uploads/
+uploads/
+
+# ── Generated Schema JSONs (auto-created on upload — not source code) ─────────
+# Commit only Credential_Schema.json as a reference example;
+# process-specific schemas are regenerated on upload.
+Schema/proc_*.json
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.orig
